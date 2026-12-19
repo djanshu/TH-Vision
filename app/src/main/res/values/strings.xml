@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TH Vision</string>
+    <string name="tagline">IPTV Player by Techhelperz</string>
+    <string name="search_hint">Search channels, movies, series…</string>
+    <string name="version">Version 1.0.0</string>
+    <string name="about_text">TH Vision is a free IPTV player by Techhelperz.\n\n• Add your own M3U playlist or Xtream Codes account\n• Live TV, Movies and Series with categories and search\n• EPG programme guide (now / next) where available\n• Favorites, recently watched and resume playback\n• Works on phone, tablet, Android TV and Fire TV\n• Backup and restore your playlists\n\nTH Vision is a player only. It does not provide, host or sell any TV channels, movies or subscriptions, and no paid content is included. The built-in “TH Free Channels” list contains only free, official public streams. You are responsible for the playlists you add and must have the right to watch that content.\n\nJoin our Telegram channel for apps, updates and tech tips in Malayalam.</string>
+</resources>

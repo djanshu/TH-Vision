@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark, premium TV-style theme. TH branding: deep navy + orange. -->
+    <style name="Theme.THVision" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#FF7A1A</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#1E88E5</item>
+        <item name="colorSurface">#0E2238</item>
+        <item name="colorOnSurface">#FFFFFF</item>
+        <item name="android:windowBackground">#071426</item>
+        <item name="android:statusBarColor">#071426</item>
+        <item name="android:navigationBarColor">#071426</item>
+    </style>
+    <style name="Theme.THVision.Player" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#FF7A1A</item>
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:windowBackground">#000000</item>
+    </style>
+</resources>
